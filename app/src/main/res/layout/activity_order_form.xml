@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Прокручиваемая область для формы -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        app:layout_constraintBottom_toTopOf="@id/footer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Блок контактных данных -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="8dp"
+                android:text="Контактные данные"
+                android:textSize="18sp" />
+
+            <!-- Поле для ввода ФИО -->
+            <EditText
+                android:id="@+id/fullNameEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="ФИО"
+                android:hint="Имя"
+                android:importantForAccessibility="yes"
+                android:inputType="textPersonName"
+                android:padding="10dp" />
+
+            <!-- Поле для ввода электронной почты -->
+            <EditText
+                android:id="@+id/emailedittext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="Электронная почта"
+                android:hint="Электронная почта"
+                android:importantForAccessibility="yes"
+                android:inputType="textEmailAddress"
+                android:padding="10dp" />
+
+            <!-- Поле для ввода телефона -->
+            <EditText
+                android:id="@+id/phoneEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="Телефон"
+                android:hint="Телефон"
+                android:importantForAccessibility="yes"
+                android:inputType="phone"
+                android:padding="10dp" />
+
+            <!-- Поле для ввода телефона -->
+            <EditText
+                android:id="@+id/CommentEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="Телефон"
+                android:hint="Комментарий"
+                android:importantForAccessibility="yes"
+                android:padding="10dp" />
+
+            <!-- Блок адреса доставки -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:paddingBottom="8dp"
+                android:text="Адрес доставки"
+                android:textSize="18sp" />
+
+            <!-- Поле для ввода адреса -->
+            <EditText
+                android:id="@+id/adressEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Адрес доставки"
+                android:inputType="text"
+                android:padding="10dp" />
+
+            <!-- Поле для ввода этажа -->
+
+            <!-- Блок адреса доставки -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:paddingBottom="8dp"
+                android:text="Тип оплаты"
+                android:textSize="18sp" />
+
+            <!-- Поле для ввода типа оплаты -->
+            <Spinner
+                android:id="@+id/paymentMethodSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/payment_methods" />
+
+            <!-- Список товаров из корзины -->
+            <TextView
+                android:id="@+id/cart_items_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:ellipsize="none"
+                android:inputType="textMultiLine"
+                android:paddingBottom="8dp"
+                android:text="Товары в корзине:"
+                android:textSize="16sp" />
+
+
+            <!-- Кнопка отправки заказа -->
+            <Button
+                android:id="@+id/submitOrderButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:background="@color/maincolor"
+                android:text="Оформить заказ"
+                android:textColor="#ffffff" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Подвал с кнопками -->
+    <LinearLayout
+        android:id="@+id/footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="bottom"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <Button
+            android:id="@+id/home_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/butfutbag"
+            android:text="Главная"
+            android:textColor="@color/black" />
+
+        <Button
+            android:id="@+id/catalog_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/butfutbag"
+            android:text="Каталог"
+            android:textColor="@color/black" />
+
+        <Button
+            android:id="@+id/cart_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/butfutbag"
+            android:text="Корзина"
+            android:textColor="@color/black" />
+
+        <Button
+            android:id="@+id/profile_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/butfutbag"
+            android:text="Профиль"
+            android:textColor="@color/black" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

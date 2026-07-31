@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/order_background.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#f0f0f0"/> <!-- Цвет фона -->
+    <corners android:radius="8dp"/> <!-- Скругление углов -->
+</shape>

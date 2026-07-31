@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Базовая тема приложения -->
+    <style name="Theme.Reliseru" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Основные цвета -->
+        <item name="colorPrimary">#5c85e4</item>
+        <item name="colorPrimaryDark">#4a6ab7</item>
+        <item name="colorAccent">#808080</item> <!-- Можно поменять, если это влияет на кнопки -->
+
+        <!-- Убираем наложение цветов кнопок -->
+        <item name="buttonStyle">@style/DefaultButtonStyle</item>
+    </style>
+
+    <!-- Стиль для кнопок -->
+    <style name="DefaultButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="android:backgroundTint">@null</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>

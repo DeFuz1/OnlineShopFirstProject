@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">reliseru</string>
+
+    <string-array name="payment_methods">
+        <item>Наличными курьеру</item>
+        <item>Онлайн с банковской карты</item>
+        <item>Банковской картой через терминал у курьера</item>
+    </string-array>
+</resources>
